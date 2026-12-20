@@ -1067,3 +1067,24 @@ body {
 }
 .yandex_map.map-gate { width: fit-content; }
 .yandex_map.map-gate > .map-activate > span { left: 50%; transform: translateX(-50%); white-space: nowrap; }
+
+#analytics-choice {
+    position: fixed; z-index: 10000; left: 14px; bottom: 14px;
+    box-sizing: border-box; width: min(460px, calc(100vw - 28px));
+    max-height: 85vh; overflow: auto; padding: 18px;
+    background: white; color: #233948; border-top: 4px solid #009ee3;
+    box-shadow: 0 3px 22px #14324540; border-radius: 6px;
+    font: 15px/1.45 Arial, sans-serif;
+}
+#analytics-choice[hidden] { display: none; }
+#analytics-choice p { margin: 0 0 12px; font: inherit; }
+#analytics-choice div { display: flex; gap: 10px; }
+#analytics-choice button {
+    flex: 1; background: #e5f4fb; color: #005880; border: 0; border-radius: 4px;
+    cursor: pointer; min-height: 44px; padding: 6px; font: bold 14px Arial,sans-serif;
+}
+#analytics-choice button[value="yes"] { background: #006a97; color: white; }
+#analytics-settings {
+    display:block; font: inherit; color: inherit; cursor: pointer; background: none;
+    text-decoration: underline; padding: 4px 0; border: 0;
+}

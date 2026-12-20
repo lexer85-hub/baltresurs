@@ -67,3 +67,10 @@
         });
     });
 })(jQuery);
+
+// Load local consent controls on every page, independently of the forms.
+;(() => {
+    const script = document.createElement('script');
+    script.src = new URL('analytics.js', document.currentScript.src).href;
+    document.head.append(script);
+})();
